@@ -1,0 +1,28 @@
+# 腾讯新闻 BonBon 游戏放行规则（Quantumult X filter_remote）
+# 用法：作为分流规则订阅添加，放在去广告规则前面
+host, r.inews.qq.com, direct
+host, w.inews.qq.com, direct
+host-suffix, inews.qq.com, direct
+host-suffix, tnews.qq.com, direct
+host, vv.video.qq.com, direct
+host, appcfg.v.qq.com, direct
+host, tab.video.qq.com, direct
+host-suffix, video.qq.com, direct
+host-suffix, ilive.qq.com, direct
+host-suffix, prize.qq.com, direct
+host-suffix, unipay.qq.com, direct
+host-suffix, bon.qq.com, direct
+host-suffix, itop.qq.com, direct
+host, bon.mini.qq.com, direct
+host, gameact.qq.com, direct
+host, gameresource.itop.qq.com, direct
+host, m.gamer.qq.com, direct
+host, m.gamematrix.qq.com, direct
+host, game.pets.qq.com, direct
+host, s.iwan.qq.com, direct
+host, h5.ssp.qq.com, direct
+host, n.ssp.qq.com, direct
+host, stest.ssp.qq.com, direct
+host-suffix, gtimg.cn, direct
+host-suffix, qpic.cn, direct
+host-suffix, map.qq.com, direct
